@@ -22,11 +22,10 @@ A robust, type-safe mobile application built with **React Native**, **Expo**, an
 
 ### Steps to Run
 1. **Clone the repository**:
--  git clone https://github.com/ahmed-hamdi-z/task-manager.git
+- git clone https://github.com/ahmed-hamdi-z/task-manager.git
 
-2. **Extract/Clone the project**:
-   ```bash
-   cd task-manager
+2. **Change the directory**:
+- cd task-manager
 
 3. **Install dependencies**:
 - npm install
